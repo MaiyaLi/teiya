@@ -1,6 +1,14 @@
-# Teiya
+<div align="center">
+  <img src="public/assets/images/teiya_hero_lockup.png" alt="Teiya" width="320" />
+</div>
 
-> *A gentle personal life companion for everyday productivity, mindful habits, and organized living.*
+<p align="center">
+  <em>A gentle personal life companion for everyday productivity, mindful habits, and organized living.</em>
+</p>
+
+<p align="center">
+  <img src="src/assets/images/teiya_calm_morning_banner_1793369354732.jpg" alt="Teiya Calm Morning Banner" width="720" />
+</p>
 
 Teiya brings tasks, habits, personal finances, notes, and daily reflections together in a calm, distraction-free workspace built for both web and Android.
 
@@ -16,6 +24,12 @@ Teiya brings tasks, habits, personal finances, notes, and daily reflections toge
 - **Life Inbox & Reminders** — Capture fleeting thoughts and manage reminders without cluttering your day.
 - **Daily Review & Insights** — Wind down with daily reflections and review your momentum over time.
 - **Customizable Themes & Mobile Ready** — Supports light, dark, lavender, and midnight themes, swipe navigation between sections, and native Android packaging via Capacitor.
+
+### Themes & App Icons
+
+| Light | Dark | Lavender | Midnight |
+| :---: | :---: | :---: | :---: |
+| <img src="public/assets/images/teiya_app_icon_light.png" alt="Light Theme Icon" width="72" /> | <img src="public/assets/images/teiya_app_icon_dark.png" alt="Dark Theme Icon" width="72" /> | <img src="public/assets/images/teiya_app_icon_lavender.png" alt="Lavender Theme Icon" width="72" /> | <img src="public/assets/images/teiya_app_icon_midnight.png" alt="Midnight Theme Icon" width="72" /> |
 
 ---
 
