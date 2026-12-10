@@ -25,6 +25,16 @@ Teiya brings tasks, habits, personal finances, notes, and daily reflections toge
 - **Daily Review & Insights** — Wind down with daily reflections and review your momentum over time.
 - **Customizable Themes & Mobile Ready** — Supports light, dark, lavender, and midnight themes, swipe navigation between sections, and native Android packaging via Capacitor.
 
+### Screenshots
+
+| Today | Planner | Habits |
+| :---: | :---: | :---: |
+| <img src="docs/screenshots/today.png" alt="Teiya Today" width="220" /> | <img src="docs/screenshots/planner.png" alt="Teiya Planner" width="220" /> | <img src="docs/screenshots/habits.png" alt="Teiya Habits" width="220" /> |
+
+| Money | Quick Vault | Insights |
+| :---: | :---: | :---: |
+| <img src="docs/screenshots/money.png" alt="Teiya Money" width="220" /> | <img src="docs/screenshots/vault.png" alt="Teiya Quick Vault" width="220" /> | <img src="docs/screenshots/insights.png" alt="Teiya Insights" width="220" /> |
+
 ### Themes & App Icons
 
 | Light | Dark | Lavender | Midnight |
