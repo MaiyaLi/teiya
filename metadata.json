@@ -1,0 +1,6 @@
+{
+  "name": "Teiya",
+  "description": "A gentle personal life companion for everyday productivity, mindful habits, and organized living.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
